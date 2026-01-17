@@ -39,5 +39,6 @@ for movie in movies:
 df = pd.DataFrame(results)
 df.to_csv("imdb_top_250_movies.csv", index=False, encoding="utf-8")
 
-print(df.head())
+print(df.head(10))
+
 print(f"Successfully scraped {len(df)} movies")
